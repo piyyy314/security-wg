@@ -13,7 +13,7 @@
   "license": "MIT",
   "dependencies": {
     "@pkgjs/nv": "^0.2.1",
-    "joi": "^17.13.3",
+    "joi": "^17.13.9",
     "semver": "^7.3.8"
   }
 }
